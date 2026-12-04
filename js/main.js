@@ -172,7 +172,7 @@ function mostrarBoletin(estudiante, estadoRegistro, estudianteEliminado) {
 }
 
 function consultarEstudiante(listaObjetos) {
-    const entrada = prompt("BUSCAR ESTUDIANTE (find)\nIngresá el nombre o el ID del estudiante:");
+    const entrada = prompt("BUSCAR ESTUDIANTE (find)\nAna, Bruno, Carla, Diego, Elena");
 
     if (entrada === null) {
         alert("Búsqueda cancelada.");
@@ -383,7 +383,7 @@ function ejecutarMenu() {
     const opcion = pedirNumeroValido(
         "SIMULADOR DE CALIFICACIONES\nElegí una opción:\n" +
         "1 - Evaluar estudiante (nuevo o sumar exámenes)\n" +
-        "2 - Buscar estudiante por nombre o ID\n" +
+        "2 - Buscar estudiante (por nombre o ID) \n" +
         "3 - Filtrar estudiantes por promedio mínimo\n" +
         "4 - Ver estadísticas generales del curso\n" +
         "5 - Salir",
